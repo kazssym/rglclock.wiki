@@ -2,5 +2,7 @@
 
 ## History
 
-The original idea was to make a rolling 3D clock as a screen saver.
-It was then created as a desk accessory.
+The original idea was to make a screen saver with a 3D clock rolling on the screen.
+It was then turned into a desk accessory as a study.
+
+It was designed to make as little load on the system as possible by limiting its update rate.
